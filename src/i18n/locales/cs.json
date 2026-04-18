@@ -1,0 +1,128 @@
+{
+  "nav": {
+    "home": "Domů",
+    "services": "Služby",
+    "solutions": "Řešení",
+    "platform": "Platforma",
+    "packages": "Balíčky",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "badge": "Digitální systémy nové generace",
+    "title": "Budujeme digitální platformy, ne jen webové stránky",
+    "subtitle": "METAWEB poskytuje komplexní technologická řešení pro restaurace, salony a podniky. Od profesionálního webu po plnohodnotný systém řízení s možností budoucího rozšíření.",
+    "cta_primary": "Konzultace zdarma",
+    "cta_secondary": "Prozkoumat řešení"
+  },
+  "who_it_is_for": {
+    "title": "Pro koho vyvíjíme?",
+    "subtitle": "Naše řešení jsou navržena na míru specifickým potřebám vašeho podnikání.",
+    "gastro": {
+      "title": "Gastronomie",
+      "desc": "Restaurace, kavárny, bistra a fastfoody. Zvyšte počet rezervací a zefektivněte objednávky."
+    },
+    "beauty": {
+      "title": "Beauty & Salony",
+      "desc": "Kadeřnictví, barbershopy, nehtová studia. Spravujte rezervace a personál bez námahy."
+    },
+    "barber": {
+      "title": "Barbershop & Pánské Holičství",
+      "desc": "Moderní holičství a grooming cluby. Online rezervace, správa členství a věrnostní rituály."
+    },
+    "custom": {
+      "title": "Enterprise & Custom",
+      "desc": "Firmy vyžadující systémy na míru, integrace API a škálovatelnou architekturu."
+    }
+  },
+  "features": {
+    "title": "Co všechno systém umí?",
+    "subtitle": "Získejte nástroje, které skutečně posunou vaše podnikání vpřed.",
+    "items": {
+      "reservation": {
+        "title": "Online rezervace",
+        "desc": "Zákazníci si mohou rezervovat stůl nebo termín 24/7 přímo z vašeho webu."
+      },
+      "qr_ordering": {
+        "title": "QR Objednávky",
+        "desc": "Moderní objednávání od stolu pomocí QR kódů pro rychlejší obsluhu."
+      },
+      "management": {
+        "title": "Správa vše v jednom",
+        "desc": "Spravujte, autorizujte a kontrolujte všechny operace odkudkoli. Plně integrované funkce od objednávek až po automatizované POS."
+      },
+      "automation": {
+        "title": "Plná automatizace",
+        "desc": "Minimalizujte personál a optimalizujte provozní náklady díky automatizovanému procesu od objednávky až po platbu."
+      },
+      "scalable": {
+        "title": "Škálovatelnost",
+        "desc": "Systém roste s vámi. Přidávejte nové moduly pomocí licenčních klíčů."
+      }
+    }
+  },
+  "vision": {
+    "title": "Naše technologická vize",
+    "subtitle": "METAWEB není jen agentura. Jsme váš technologický partner.",
+    "desc": "Vyvíjíme systémy připravené na budoucnost. Naše architektura je postavena na moderních technologiích, umožňuje správu licencí a je připravena na transformaci v plnohodnotný SaaS (Software as a Service).",
+    "points": [
+      "Modulární architektura",
+      "Správa licencí a domén",
+      "Vysoká bezpečnost a výkon",
+      "Připraveno pro integrace třetích stran"
+    ]
+  },
+  "brand_value": {
+    "title": "Proč potřebujete profesionální web?",
+    "subtitle": "Web není jen o informacích; je to tvář vaší značky v digitální éře.",
+    "items": {
+      "reputation": {
+        "title": "Zvyšte hodnotu značky",
+        "desc": "Špičkový web dělá vaši restauraci nebo salon důvěryhodnější a profesionálnější v očích zákazníků."
+      },
+      "remote_control": {
+        "title": "Správa odkudkoli a kdykoli",
+        "desc": "Kontrolujte tržby, zaměstnance a detailní oprávnění přímo ve svém telefonu, ať jste kdekoli."
+      },
+      "labor_saving": {
+        "title": "Optimalizace nákladů na personál",
+        "desc": "Snižte zátěž svých zaměstnanců díky plně automatizovanému objednávkovému systému, který vám pomůže fungovat s méně zdroji."
+      },
+      "all_in_one": {
+        "title": "Řešení vše v jednom",
+        "desc": "Od propagace a rezervací až po pokladnu (POS) a objednávky. METAWEB integruje vše do jednoho systému."
+      },
+      "advertising": {
+        "title": "Efektivní marketing",
+        "desc": "Snadno oslovte tisíce nových zákazníků prostřednictvím Google a sociálních sítí díky SEO optimalizaci."
+      }
+    }
+  },
+  "process": {
+    "title": "Jak spolupracujeme",
+    "steps": {
+      "1": { "title": "Analýza", "desc": "Pochopíme vaše obchodní cíle a procesy." },
+      "2": { "title": "Návrh", "desc": "Vytvoříme UX/UI design a architekturu systému." },
+      "3": { "title": "Vývoj", "desc": "Naprogramujeme řešení na moderním technologickém stacku." },
+      "4": { "title": "Spuštění & Podpora", "desc": "Nasadíme systém a zajistíme dlouhodobou údržbu." }
+    }
+  },
+  "contact": {
+    "title": "Začněte svou digitální transformaci",
+    "subtitle": "Kontaktujte nás pro nezávaznou konzultaci vašeho projektu.",
+    "form": {
+      "name": "Jméno",
+      "email": "E-mail",
+      "phone": "Telefon",
+      "message": "Zpráva",
+      "submit": "Odeslat zprávu"
+    },
+    "info": {
+      "email": "info@metaweb.cz",
+      "phone": "+420 722 636 888"
+    }
+  },
+  "footer": {
+    "brand_statement": "Budujeme digitální systémy, které pohánějí moderní podnikání.",
+    "rights": "Všechna práva vyhrazena."
+  }
+}

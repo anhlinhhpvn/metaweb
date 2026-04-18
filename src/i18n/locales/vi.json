@@ -1,0 +1,128 @@
+{
+  "nav": {
+    "home": "Trang chủ",
+    "services": "Dịch vụ",
+    "solutions": "Giải pháp",
+    "platform": "Nền tảng",
+    "packages": "Bảng giá",
+    "contact": "Liên hệ"
+  },
+  "hero": {
+    "badge": "Hệ thống số thế hệ mới",
+    "title": "Chúng tôi xây dựng nền tảng số, không chỉ là website",
+    "subtitle": "METAWEB cung cấp giải pháp công nghệ toàn diện cho nhà hàng, tiệm nail, salon và doanh nghiệp. Từ website chuyên nghiệp đến hệ thống quản lý vận hành có khả năng mở rộng trong tương lai.",
+    "cta_primary": "Nhận tư vấn miễn phí",
+    "cta_secondary": "Khám phá giải pháp"
+  },
+  "who_it_is_for": {
+    "title": "Giải pháp dành cho ai?",
+    "subtitle": "Hệ thống được thiết kế chuyên biệt để giải quyết bài toán thực tế của doanh nghiệp bạn.",
+    "gastro": {
+      "title": "Nhà hàng & F&B",
+      "desc": "Nhà hàng, quán cafe, quán ăn. Tăng lượng đặt bàn và tối ưu quy trình gọi món."
+    },
+    "beauty": {
+      "title": "Nail & Hair Salon",
+      "desc": "Tiệm nail, salon tóc, spa. Quản lý lịch hẹn, nhân viên và khách hàng chuyên nghiệp."
+    },
+    "barber": {
+      "title": "Barbershop chuyên nghiệp",
+      "desc": "Tiệm cắt tóc nam, Grooming club. Hệ thống đặt lịch nhanh, quản lý membership và dịch vụ râu/tóc."
+    },
+    "custom": {
+      "title": "Doanh nghiệp & Custom",
+      "desc": "Hệ thống theo yêu cầu riêng, tích hợp API và kiến trúc phần mềm mở rộng."
+    }
+  },
+  "features": {
+    "title": "Hệ thống làm được gì?",
+    "subtitle": "Sở hữu những công cụ thực sự giúp doanh nghiệp của bạn tiến lên.",
+    "items": {
+      "reservation": {
+        "title": "Đặt bàn / Đặt lịch Online",
+        "desc": "Khách hàng có thể đặt lịch 24/7 trực tiếp từ website của bạn một cách dễ dàng."
+      },
+      "qr_ordering": {
+        "title": "Gọi món qua QR Code",
+        "desc": "Trải nghiệm gọi món hiện đại tại bàn, giúp phục vụ nhanh hơn và giảm sai sót."
+      },
+      "management": {
+        "title": "Quản lý & Thu ngân (All-in-one)",
+        "desc": "Quản lý, phân quyền, và kiểm soát mọi hoạt động từ bất cứ đâu. Tích hợp đầy đủ tính năng từ gọi món đến thu ngân (POS) tự động."
+      },
+      "automation": {
+        "title": "Tự động hóa hoàn toàn",
+        "desc": "Giảm thiểu nhân viên phục vụ và tối ưu hóa chi phí vận hành nhờ quy trình tự động từ việc gọi món đến thanh toán."
+      },
+      "scalable": {
+        "title": "Mở rộng linh hoạt",
+        "desc": "Hệ thống lớn lên cùng doanh nghiệp. Dễ dàng kích hoạt thêm module bằng License Key."
+      }
+    }
+  },
+  "vision": {
+    "title": "Tầm nhìn công nghệ",
+    "subtitle": "METAWEB không chỉ là agency. Chúng tôi là đối tác công nghệ của bạn.",
+    "desc": "Chúng tôi phát triển các hệ thống hướng tới tương lai. Kiến trúc phần mềm được xây dựng trên công nghệ hiện đại, hỗ trợ quản lý bản quyền (License-ready) và sẵn sàng chuyển đổi thành nền tảng SaaS thực thụ.",
+    "points": [
+      "Kiến trúc Module hóa",
+      "Quản lý License & Tên miền",
+      "Bảo mật & Hiệu suất cao",
+      "Sẵn sàng tích hợp hệ thống bên thứ 3"
+    ]
+  },
+  "brand_value": {
+    "title": "Tại sao cần Website chuyên nghiệp?",
+    "subtitle": "Website không chỉ là nơi hiển thị thông tin, mà là bộ mặt thương hiệu của bạn trong kỷ nguyên số.",
+    "items": {
+      "reputation": {
+        "title": "Nâng tầm thương hiệu",
+        "desc": "Một website đẳng cấp giúp quán ăn, tiệm nail của bạn trở nên uy tín và chuyên nghiệp hơn trong mắt khách hàng."
+      },
+      "remote_control": {
+        "title": "Quản lý mọi lúc mọi nơi",
+        "desc": "Kiểm soát doanh thu, nhân sự và phân quyền chi tiết ngay trên điện thoại của bạn, dù bạn đang ở bất cứ đâu."
+      },
+      "labor_saving": {
+        "title": "Tối ưu chi phí nhân sự",
+        "desc": "Giảm tải cho đội ngũ nhân viên nhờ hệ thống gọi món tự động hoàn toàn, giúp bạn vận hành trơn tru với ít nguồn lực hơn."
+      },
+      "all_in_one": {
+        "title": "Giải pháp Tất-cả-trong-một",
+        "desc": "Từ quảng bá, đặt lịch, gọi món đến thu ngân (POS). METAWEB tích hợp mọi thứ vào một hệ thống duy nhất."
+      },
+      "advertising": {
+        "title": "Quảng bá hiệu quả",
+        "desc": "Dễ dàng tiếp cận hàng ngàn khách hàng mới thông qua Google và mạng xã hội nhờ hệ thống được tối ưu hóa SEO."
+      }
+    }
+  },
+  "process": {
+    "title": "Quy trình hợp tác",
+    "steps": {
+      "1": { "title": "Phân tích", "desc": "Tìm hiểu sâu về mô hình kinh doanh và mục tiêu của bạn." },
+      "2": { "title": "Thiết kế", "desc": "Lên kiến trúc hệ thống và thiết kế giao diện UX/UI cao cấp." },
+      "3": { "title": "Phát triển", "desc": "Lập trình hệ thống với tiêu chuẩn chất lượng khắt khe nhất." },
+      "4": { "title": "Triển khai & Bảo trì", "desc": "Đưa hệ thống vào vận hành và đồng hành hỗ trợ dài hạn." }
+    }
+  },
+  "contact": {
+    "title": "Bắt đầu chuyển đổi số ngay hôm nay",
+    "subtitle": "Liên hệ với chúng tôi để được tư vấn lộ trình phù hợp nhất cho doanh nghiệp của bạn.",
+    "form": {
+      "name": "Họ và tên",
+      "email": "Email",
+      "phone": "Số điện thoại",
+      "message": "Nội dung tin nhắn",
+      "submit": "Gửi yêu cầu"
+    },
+    "info": {
+      "email": "info@metaweb.cz",
+      "phone": "+420 722 636 888"
+    }
+  },
+  "footer": {
+    "brand_statement": "Kiến tạo hệ thống số thúc đẩy sự phát triển của doanh nghiệp hiện đại.",
+    "rights": "Bản quyền thuộc về METAWEB."
+  }
+}

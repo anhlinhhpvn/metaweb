@@ -1,0 +1,128 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "solutions": "Solutions",
+    "platform": "Platform",
+    "packages": "Packages",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Next-Gen Digital Systems",
+    "title": "We build digital platforms, not just websites",
+    "subtitle": "METAWEB provides comprehensive technology solutions for restaurants, salons, and enterprises. From professional websites to full-fledged management systems with future scalability.",
+    "cta_primary": "Free Consultation",
+    "cta_secondary": "Explore Solutions"
+  },
+  "who_it_is_for": {
+    "title": "Who do we build for?",
+    "subtitle": "Our solutions are tailored to the specific needs of your business.",
+    "gastro": {
+      "title": "Gastronomy",
+      "desc": "Restaurants, cafes, bistros, and fast food. Increase reservations and streamline orders."
+    },
+    "beauty": {
+      "title": "Beauty & Salons",
+      "desc": "Hairdressers, barbershops, nail studios. Manage bookings and staff effortlessly."
+    },
+    "barber": {
+      "title": "Professional Barbershop",
+      "desc": "Gentlemen's grooming, barbershops. Fast booking system, membership management, and specialized services."
+    },
+    "custom": {
+      "title": "Enterprise & Custom",
+      "desc": "Companies requiring custom systems, API integrations, and scalable architecture."
+    }
+  },
+  "features": {
+    "title": "What can the system do?",
+    "subtitle": "Get the tools that truly move your business forward.",
+    "items": {
+      "reservation": {
+        "title": "Online Reservations",
+        "desc": "Customers can book a table or appointment 24/7 directly from your website."
+      },
+      "qr_ordering": {
+        "title": "QR Ordering",
+        "desc": "Modern table ordering using QR codes for faster service."
+      },
+      "management": {
+        "title": "All-in-one Management",
+        "desc": "Manage, authorize, and control all operations from anywhere. Fully integrated features from ordering to automated POS."
+      },
+      "automation": {
+        "title": "Full Automation",
+        "desc": "Minimize waiting staff and optimize operating costs thanks to an automated process from ordering to payment."
+      },
+      "scalable": {
+        "title": "Scalability",
+        "desc": "The system grows with you. Add new modules using license keys."
+      }
+    }
+  },
+  "vision": {
+    "title": "Our Technology Vision",
+    "subtitle": "METAWEB is not just an agency. We are your technology partner.",
+    "desc": "We develop future-ready systems. Our architecture is built on modern technologies, enables license management, and is ready to transform into a full-fledged SaaS (Software as a Service).",
+    "points": [
+      "Modular Architecture",
+      "License and Domain Management",
+      "High Security and Performance",
+      "Ready for Third-Party Integrations"
+    ]
+  },
+  "brand_value": {
+    "title": "Why you need a professional website?",
+    "subtitle": "A website is not just for information; it is the face of your brand in the digital age.",
+    "items": {
+      "reputation": {
+        "title": "Elevate Your Brand",
+        "desc": "A high-end website makes your restaurant or salon more reliable and professional in the eyes of customers."
+      },
+      "remote_control": {
+        "title": "Manage Anywhere, Anytime",
+        "desc": "Control revenue, staff, and detailed authorization right on your phone, no matter where you are."
+      },
+      "labor_saving": {
+        "title": "Optimize Labor Costs",
+        "desc": "Reduce the burden on your staff with a fully automated ordering system, helping you run smoothly with fewer resources."
+      },
+      "all_in_one": {
+        "title": "All-in-one Solution",
+        "desc": "From promotion and booking to POS and ordering. METAWEB integrates everything into a single system."
+      },
+      "advertising": {
+        "title": "Effective Marketing",
+        "desc": "Easily reach thousands of new customers through Google and social media with SEO-optimized systems."
+      }
+    }
+  },
+  "process": {
+    "title": "How we work together",
+    "steps": {
+      "1": { "title": "Analysis", "desc": "We understand your business goals and processes." },
+      "2": { "title": "Design", "desc": "We create UX/UI design and system architecture." },
+      "3": { "title": "Development", "desc": "We program the solution on a modern tech stack." },
+      "4": { "title": "Launch & Support", "desc": "We deploy the system and provide long-term maintenance." }
+    }
+  },
+  "contact": {
+    "title": "Start your digital transformation",
+    "subtitle": "Contact us for a no-obligation consultation of your project.",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "message": "Message",
+      "submit": "Send Message"
+    },
+    "info": {
+      "email": "info@metaweb.cz",
+      "phone": "+420 722 636 888"
+    }
+  },
+  "footer": {
+    "brand_statement": "Building digital systems that power modern businesses.",
+    "rights": "All rights reserved."
+  }
+}
